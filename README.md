@@ -26,7 +26,7 @@ Objective
     echo "     SIMPLE VOTING SYSTEM"
     echo "================================"
     echo ""
-    echo "📋 Description:"
+    echo "Description:"
     echo "This simple voting system allows students to vote for a class representative."
     echo "You can vote for one of the three candidates: Alice, Bob, or Carol."
     echo "The votes are stored and counted in real time."
